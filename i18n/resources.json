@@ -1,0 +1,354 @@
+{
+  "en": {
+    "common": {
+      "appName": "ZenFlow Labs",
+      "subtitle": "Conceptual R&D • No commercial release",
+      "watermark": "Prototype R&D • Not for commercial release • zenflowlabs.netlify.app",
+      "viewTranslation": "View translation",
+      "language": "Language",
+      "settings": "Settings",
+      "close": "Close",
+      "save": "Save",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "export": "Export",
+      "import": "Import"
+    },
+    "home": {
+      "welcome": "Welcome to ZenFlow Labs",
+      "focusNow": "Start Focus",
+      "breathe": "Breathe",
+      "journal": "Journal",
+      "habits": "Habits",
+      "dashboard": "Dashboard",
+      "todayStats": "Today's Flow"
+    },
+    "focus": {
+      "title": "Focus Mode",
+      "startSession": "Start Session",
+      "pauseSession": "Pause",
+      "resumeSession": "Resume",
+      "endSession": "End Session",
+      "selectAmbience": "Choose Ambience",
+      "ambience": {
+        "rain": "Rain",
+        "forest": "Forest Wind",
+        "river": "River Flow",
+        "fire": "Campfire",
+        "ocean": "Ocean Waves",
+        "birds": "Morning Birds"
+      },
+      "sessionComplete": "Session complete",
+      "youFocused": "You focused for",
+      "minutes": "minutes",
+      "breakTime": "Time for a break",
+      "relax": "Take a moment to relax",
+      "nextSession": "Next focus in",
+      "adjustSettings": "Adjust timer",
+      "workDuration": "Work",
+      "breakDuration": "Break",
+      "focusStats": "{{percent}}% of your plan today"
+    },
+    "habits": {
+      "title": "Habit Flow",
+      "addHabit": "Add Habit",
+      "suggested": "Suggested Habits",
+      "drinkWater": "Drink water",
+      "deepBreath": "Deep breath",
+      "neckStretch": "Neck stretch",
+      "walkMinutes": "Walk 2 mins",
+      "gratitude": "Say thanks",
+      "yourHabits": "Your Habits",
+      "streak": "day streak",
+      "completed": "Completed",
+      "missed": "Missed",
+      "forgiveness": "Tap to return to center",
+      "milestoneSakura": "Sakura blooming! 7-day streak achieved",
+      "dayStreak": "{{count}} day",
+      "daysStreak": "{{count}} days",
+      "markComplete": "Mark complete",
+      "lastCompleted": "Last completed {{time}} ago"
+    },
+    "journal": {
+      "title": "Stress Clarity",
+      "writeNow": "Write Now",
+      "todaysPrompt": "Today's Question",
+      "prompts": [
+        "What weighs on you today?",
+        "Name one small win.",
+        "What can you let go of?",
+        "What brought you peace?",
+        "What are you grateful for?",
+        "How did you care for yourself?"
+      ],
+      "emotion": "How do you feel?",
+      "calm": "Calm",
+      "peaceful": "Peaceful",
+      "anxious": "Anxious",
+      "stressed": "Stressed",
+      "focused": "Focused",
+      "tired": "Tired",
+      "yourEntry": "Your reflection",
+      "entryTime": "Wrote at {{time}}",
+      "entries": "Entries",
+      "noEntries": "Start by reflecting",
+      "emotionResponse": {
+        "anxious": "You are safe. Breathe with me.",
+        "stressed": "This too shall pass.",
+        "tired": "Rest is productive.",
+        "focused": "You are flowing.",
+        "peaceful": "Stay here.",
+        "calm": "You are centered."
+      }
+    },
+    "breathing": {
+      "title": "Breathing Anchor",
+      "description": "Return to your breath",
+      "technique": {
+        "boxBreathing": "Box Breathing",
+        "478": "4-7-8 Technique",
+        "belly": "Belly Breathing"
+      },
+      "instructions": {
+        "boxBreathing": "Inhale 4 • Hold 4 • Exhale 4 • Hold 4",
+        "478": "Inhale 4 • Hold 7 • Exhale 8",
+        "belly": "Hand on belly • Slow, deep breaths"
+      },
+      "inhale": "Inhale",
+      "hold": "Hold",
+      "exhale": "Exhale"
+    },
+    "evening": {
+      "title": "Evening Ritual",
+      "time": "It's time to wind down",
+      "step1": "Reflect",
+      "step1Prompt": "Complete your day in one sentence.",
+      "step2": "Release",
+      "step2Text": "Let go of one worry",
+      "step2Action": "Watch it dissolve",
+      "step3": "Prepare",
+      "step3Text": "Settling into rest",
+      "step3Action": "Sleep well",
+      "driftOff": "Drifting off..."
+    },
+    "dashboard": {
+      "title": "Zen Dashboard",
+      "focus": "Focus",
+      "habits": "Habits",
+      "clarity": "Clarity",
+      "focusMinutes": "Focus minutes today",
+      "habitConsistency": "7-day consistency",
+      "emotionalTrend": "Emotional trend",
+      "weeklyInsight": "Your optimal focus time: {{time}}",
+      "noData": "Start a session to see your flow"
+    },
+    "garden": {
+      "title": "Zen Garden",
+      "petals": "petals gathered",
+      "treeGrowing": "Your tree is growing",
+      "fallsGently": "Petals fall gently"
+    },
+    "letter": {
+      "title": "Letter to Yourself",
+      "writeFor": "Write for yourself 7 days from now",
+      "placeholder": "Dear future self...",
+      "sealed": "Letter sealed",
+      "revealedAt": "Revealed {{date}}",
+      "fromPast": "A letter from your past self"
+    },
+    "settings": {
+      "title": "Settings",
+      "language": "Language",
+      "soundHaptics": "Sound & Haptics",
+      "soundEnabled": "Sound",
+      "hapticsEnabled": "Haptics",
+      "focusSettings": "Focus Settings",
+      "workMinutes": "Work session",
+      "breakMinutes": "Break duration",
+      "eveningTime": "Evening ritual time",
+      "personalMantra": "Your mantra",
+      "mantraPlaceholder": "I am enough. I flow.",
+      "export": "Export All Data",
+      "delete": "Delete All Data",
+      "deleteConfirm": "This cannot be undone",
+      "about": "About",
+      "version": "Version 1.0 • Offline • Private • Encrypted"
+    }
+  },
+  "id": {
+    "common": {
+      "appName": "ZenFlow Labs",
+      "subtitle": "Prototipe R&D • Tidak untuk rilis komersial",
+      "watermark": "Prototipe R&D • Tidak untuk rilis komersial • zenflowlabs.netlify.app",
+      "viewTranslation": "Lihat terjemahan",
+      "language": "Bahasa",
+      "settings": "Pengaturan",
+      "close": "Tutup",
+      "save": "Simpan",
+      "cancel": "Batal",
+      "delete": "Hapus",
+      "export": "Ekspor",
+      "import": "Impor"
+    },
+    "home": {
+      "welcome": "Selamat datang di ZenFlow Labs",
+      "focusNow": "Mulai Fokus",
+      "breathe": "Napas",
+      "journal": "Jurnal",
+      "habits": "Kebiasaan",
+      "dashboard": "Dashboard",
+      "todayStats": "Aliran Hari Ini"
+    },
+    "focus": {
+      "title": "Mode Fokus",
+      "startSession": "Mulai Sesi",
+      "pauseSession": "Jeda",
+      "resumeSession": "Lanjutkan",
+      "endSession": "Akhiri",
+      "selectAmbience": "Pilih Suara Alam",
+      "ambience": {
+        "rain": "Hujan",
+        "forest": "Angin Hutan",
+        "river": "Aliran Sungai",
+        "fire": "Api Unggun",
+        "ocean": "Gelombang Laut",
+        "birds": "Burung Pagi"
+      },
+      "sessionComplete": "Sesi selesai",
+      "youFocused": "Kamu fokus selama",
+      "minutes": "menit",
+      "breakTime": "Waktunya istirahat",
+      "relax": "Ambil waktu untuk bersantai",
+      "nextSession": "Sesi fokus berikutnya dalam",
+      "adjustSettings": "Atur timer",
+      "workDuration": "Kerja",
+      "breakDuration": "Istirahat",
+      "focusStats": "{{percent}}% dari rencana hari ini"
+    },
+    "habits": {
+      "title": "Aliran Kebiasaan",
+      "addHabit": "Tambah Kebiasaan",
+      "suggested": "Kebiasaan Saran",
+      "drinkWater": "Minum air",
+      "deepBreath": "Napas dalam",
+      "neckStretch": "Regang leher",
+      "walkMinutes": "Jalan 2 menit",
+      "gratitude": "Ucap syukur",
+      "yourHabits": "Kebiasaanmu",
+      "streak": "hari berturut-turut",
+      "completed": "Selesai",
+      "missed": "Terlewat",
+      "forgiveness": "Ketuk untuk kembali ke pusat",
+      "milestoneSakura": "Sakura mekar! Streak 7 hari tercapai",
+      "dayStreak": "{{count}} hari",
+      "daysStreak": "{{count}} hari",
+      "markComplete": "Tandai selesai",
+      "lastCompleted": "Terakhir selesai {{time}} lalu"
+    },
+    "journal": {
+      "title": "Kejernihan Stres",
+      "writeNow": "Tulis Sekarang",
+      "todaysPrompt": "Pertanyaan Hari Ini",
+      "prompts": [
+        "Apa yang memberatkanmu hari ini?",
+        "Sebut satu kemenangan kecil.",
+        "Apa yang bisa kamu lepaskan?",
+        "Apa yang membawa kedamaian?",
+        "Apa yang kamu syukuri?",
+        "Bagaimana kamu merawat diri?"
+      ],
+      "emotion": "Bagaimana perasaanmu?",
+      "calm": "Tenang",
+      "peaceful": "Damai",
+      "anxious": "Cemas",
+      "stressed": "Stres",
+      "focused": "Fokus",
+      "tired": "Lelah",
+      "yourEntry": "Refleksimu",
+      "entryTime": "Ditulis pada {{time}}",
+      "entries": "Jurnal",
+      "noEntries": "Mulai dengan refleksi",
+      "emotionResponse": {
+        "anxious": "Kamu aman. Bernapas bersamaku.",
+        "stressed": "Ini pun akan berlalu.",
+        "tired": "Istirahat itu produktif.",
+        "focused": "Kamu mengalir.",
+        "peaceful": "Tetap di sini.",
+        "calm": "Kamu terpusat."
+      }
+    },
+    "breathing": {
+      "title": "Jangkar Napas",
+      "description": "Kembali ke napasmu",
+      "technique": {
+        "boxBreathing": "Napas Kotak",
+        "478": "Teknik 4-7-8",
+        "belly": "Napas Perut"
+      },
+      "instructions": {
+        "boxBreathing": "Tarik 4 • Tahan 4 • Hembus 4 • Tahan 4",
+        "478": "Tarik 4 • Tahan 7 • Hembus 8",
+        "belly": "Tangan di perut • Napas lambat & dalam"
+      },
+      "inhale": "Tarik",
+      "hold": "Tahan",
+      "exhale": "Hembus"
+    },
+    "evening": {
+      "title": "Ritual Malam",
+      "time": "Waktunya untuk istirahat",
+      "step1": "Refleksi",
+      "step1Prompt": "Tutup hari dalam satu kalimat.",
+      "step2": "Lepaskan",
+      "step2Text": "Biarkan pergi satu kekhawatiran",
+      "step2Action": "Saksikan hilang",
+      "step3": "Persiapan",
+      "step3Text": "Bersiaplah untuk istirahat",
+      "step3Action": "Tidur nyenyak",
+      "driftOff": "Melayang..."
+    },
+    "dashboard": {
+      "title": "Dashboard Zen",
+      "focus": "Fokus",
+      "habits": "Kebiasaan",
+      "clarity": "Kejernihan",
+      "focusMinutes": "Menit fokus hari ini",
+      "habitConsistency": "Konsistensi 7 hari",
+      "emotionalTrend": "Tren emosi",
+      "weeklyInsight": "Waktu fokus optimalmu: {{time}}",
+      "noData": "Mulai sesi untuk melihat aliran"
+    },
+    "garden": {
+      "title": "Taman Zen",
+      "petals": "kelopak terkumpul",
+      "treeGrowing": "Pohonmu tumbuh",
+      "fallsGently": "Kelopak jatuh lembut"
+    },
+    "letter": {
+      "title": "Surat untuk Dirimu",
+      "writeFor": "Tulis untuk dirimu 7 hari ke depan",
+      "placeholder": "Sayang diri masa depan...",
+      "sealed": "Surat tersegel",
+      "revealedAt": "Terbuka {{date}}",
+      "fromPast": "Surat dari diri masa lalumu"
+    },
+    "settings": {
+      "title": "Pengaturan",
+      "language": "Bahasa",
+      "soundHaptics": "Suara & Getar",
+      "soundEnabled": "Suara",
+      "hapticsEnabled": "Getar",
+      "focusSettings": "Pengaturan Fokus",
+      "workMinutes": "Sesi kerja",
+      "breakMinutes": "Durasi istirahat",
+      "eveningTime": "Waktu ritual malam",
+      "personalMantra": "Mantramu",
+      "mantraPlaceholder": "Aku cukup. Aku mengalir.",
+      "export": "Ekspor Semua Data",
+      "delete": "Hapus Semua Data",
+      "deleteConfirm": "Ini tidak bisa dibatalkan",
+      "about": "Tentang",
+      "version": "Versi 1.0 • Offline • Pribadi • Terenkripsi"
+    }
+  }
+}
